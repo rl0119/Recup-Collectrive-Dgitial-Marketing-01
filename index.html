@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recup Collective</title>
+
+  <!-- CSS -->
+  <style>
+    /* Reset & basics */
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+    body { line-height: 1.6; background-color: #f9fdf9; color: #333; }
+
+    /* Header */
+    header { background-color: #e6f2e6; padding: 20px 40px; display: flex; justify-content: space-between; align-items: center; }
+    .logo { font-size: 1.8em; font-weight: bold; color: #2d6a4f; }
+    nav ul { list-style: none; display: flex; gap: 20px; }
+    nav ul li a { text-decoration: none; color: #2d6a4f; font-weight: 500; }
+    .cta-btn { background-color: #2d6a4f; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; }
+
+    /* Hero */
+    .hero { display: flex; flex-wrap: wrap; align-items: center; padding: 60px 40px; justify-content: center; background-color: #d9f0d9; }
+    .hero-text { flex: 1 1 400px; margin-right: 40px; }
+    .hero-text h1 { font-size: 2.5em; color: #1b4332; margin-bottom: 20px; }
+    .hero-text p { font-size: 1.2em; margin-bottom: 20px; }
+    .btn, .btn-secondary { text-decoration: none; padding: 10px 20px; border-radius: 5px; margin-right: 10px; }
+    .btn { background-color: #2d6a4f; color: white; }
+    .btn-secondary { background-color: white; color: #2d6a4f; border: 2px solid #2d6a4f; }
+
+    .hero-image img { max-width: 100%; border-radius: 10px; }
+
+    /* Mission section */
+    .mission { padding: 60px 40px; text-align: center; }
+    .mission h2 { font-size: 2em; margin-bottom: 20px; color: #2d6a4f; }
+    .mission p { font-size: 1.1em; max-width: 700px; margin: 0 auto 40px auto; }
+    .mission-cards { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
+    .mission-cards .card { background-color: #f0fff0; padding: 20px; border-radius: 10px; width: 250px; }
+    .mission-cards h3 { color: #1b4332; margin-bottom: 10px; }
+
+    /* Featured Products */
+    .featured-products { padding: 60px 40px; background-color: #e6f2e6; text-align: center; }
+    .featured-products h2 { font-size: 2em; margin-bottom: 40px; color: #2d6a4f; }
+    .products-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
+    .product-card { background-color: #f0fff0; padding: 20px; border-radius: 10px; width: 250px; text-align: center; }
+    .product-card img { max-width: 100%; border-radius: 10px; margin-bottom: 15px; }
+    .product-card h3 { color: #1b4332; margin-bottom: 10px; }
+    .product-card p { margin-bottom: 10px; }
+    .price { font-weight: bold; margin-bottom: 10px; }
+    .add-cart { background-color: #2d6a4f; color: white; border: none; padding: 10px 15px; border-radius: 5px; cursor: pointer; }
+
+    /* Footer */
+    footer { background-color: #2d6a4f; color: white; text-align: center; padding: 20px; margin-top: 40px; }
+
+    /* Responsive */
+    @media(max-width: 768px) {
+      .hero { flex-direction: column; text-align: center; }
+      .hero-text { margin-right: 0; }
+      .mission-cards { flex-direction: column; }
+      .products-grid { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">Recup Collective</div>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a href="#products" class="cta-btn">Shop Now</a>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Reusable. Sustainable. Beautiful.</h1>
+      <p>Join the movement towards a zero-waste lifestyle with our eco-friendly collection</p>
+      <a href="#products" class="btn">Explore Collection</a>
+      <a href="#about" class="btn-secondary">Learn More</a>
+    </div>
+    <div class="hero-image">
+      <img src="https://images.unsplash.com/photo-1669293020268-3112a1f69eec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzdXN0YWluYWJsZSUyMHdhdGVyJTIwYm90dGxlfGVufDF8fHx8MTc2MjM1MDUxMXww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" alt="Sustainable Water Bottle">
+    </div>
+  </section>
+
+  <!-- Mission -->
+  <section class="mission" id="about">
+    <h2>Our Mission</h2>
+    <p>We believe in creating products that don't cost the earth. Every purchase helps reduce waste and supports sustainable living for everyone.</p>
+    <div class="mission-cards">
+      <div class="card">
+        <h3>Zero Waste</h3>
+        <p>Every product is designed to eliminate single-use plastics and reduce environmental impact.</p>
+      </div>
+      <div class="card">
+        <h3>Sustainable</h3>
+        <p>Made from eco-friendly materials that are biodegradable or infinitely recyclable.</p>
+      </div>
+      <div class="card">
+        <h3>Community</h3>
+        <p>Building a collective of conscious consumers committed to a better planet.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Products -->
+  <section class="featured-products" id="products">
+    <h2>Featured Products</h2>
+    <div class="products-grid">
+      <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1576788903709-5c3eda911324?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxyZXVzYWJsZSUyMGNvZmZlZSUyMGN1cHxlbnwxfHx8fDE3NjI0MzgxNjF8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" alt="Eco Water Bottle">
+        <h3>Eco Water Bottle</h3>
+        <p>Insulated stainless steel bottle that keeps drinks cold for 24 hours</p>
+        <p class="price">$32</p>
+        <button class="add-cart">Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1576788903709-5c3eda911324?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxyZXVzYWJsZSUyMGNvZmZlZSUyMGN1cHxlbnwxfHx8fDE3NjI0MzgxNjF8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" alt="Reusable Coffee Cup">
+        <h3>Reusable Coffee Cup</h3>
+        <p>Bamboo fiber cup with silicone lid, perfect for your daily commute</p>
+        <p class="price">$24</p>
+        <button class="add-cart">Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1761793126810-58e0cd971057?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxlY28lMjBzaG9wcGluZyUyMGJhZ3xlbnwxfHx8fDE3NjI0MzgxNjF8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" alt="Organic Tote Bag">
+        <h3>Organic Tote Bag</h3>
+        <p>Durable organic cotton bag for all your shopping needs</p>
+        <p class="price">$18</p>
+        <button class="add-cart">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact" style="padding:60px 40px; text-align:center;">
+    <h2>Get In Touch</h2>
+    <p>Have questions? We'd love to hear from you. Send us a message and we'll respond as soon as possible.</p>
+    <form style="max-width:500px;margin:0 auto;">
+      <input type="text" placeholder="Your name" required style="width:100%;padding:10px;margin-bottom:10px;">
+      <input type="email" placeholder="your@email.com" required style="width:100%;padding:10px;margin-bottom:10px;">
+      <textarea placeholder="Tell us what you're thinking..." required style="width:100%;padding:10px;margin-bottom:10px;"></textarea>
+      <button type="submit" style="padding:10px 15px;background:#2d6a4f;color:white;border:none;border-radius:5px;cursor:pointer;">Send Message</button>
+    </form>
+    <div style="margin-top:30px;">
+      <p>Email: hello@recupcollective.com | Phone: +1 (555) 123-4567</p>
+      <p>Address: 123 Green Street, Portland, OR 97204</p>
+      <p>Join Our Newsletter: <input type="email" placeholder="Enter your email"><button style="padding:5px 10px;background:#2d6a4f;color:white;border:none;border-radius:3px;cursor:pointer;">Subscribe</button></p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>Recup Collective - Making sustainable living accessible to everyone, one reusable product at a time.</p>
+  </footer>
+
+  <!-- JS -->
+  <script>
+    // Add simple alert for Add to Cart
+    const buttons = document.querySelectorAll(".add-cart");
+    buttons.forEach(btn => {
+      btn.addEventListener("click", () => {
+        alert("Product added to cart!");
+      });
+    });
+  </script>
+
+</body>
+</html>
